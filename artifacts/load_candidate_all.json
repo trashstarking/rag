@@ -1,0 +1,786 @@
+{
+  "config": "candidate",
+  "version": "candidate-v1",
+  "levels": [
+    {
+      "concurrency": 1,
+      "requests": 30,
+      "ok": 30,
+      "errors": 0,
+      "ttft_p50_ms": 4911.46,
+      "ttft_p95_ms": 17672.55,
+      "total_p50_ms": 5647.72,
+      "total_p95_ms": 17683.21,
+      "rps": 0.132,
+      "tokens_in": 20287,
+      "tokens_out": 7702,
+      "cost_usd": 0.0,
+      "note": "при n=30 оценка p95 имеет повышенную дисперсию",
+      "samples": [
+        {
+          "ok": true,
+          "ttft_ms": 3133.22,
+          "total_ms": 3144.29,
+          "tokens_in": 482,
+          "tokens_out": 180,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 2793.1,
+          "total_ms": 2803.3,
+          "tokens_in": 160,
+          "tokens_out": 112,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 9974.31,
+          "total_ms": 9986.17,
+          "tokens_in": 695,
+          "tokens_out": 494,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 8387.53,
+          "total_ms": 8417.46,
+          "tokens_in": 1212,
+          "tokens_out": 189,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 5632.87,
+          "total_ms": 5647.72,
+          "tokens_in": 809,
+          "tokens_out": 233,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 15741.48,
+          "total_ms": 15749.29,
+          "tokens_in": 2245,
+          "tokens_out": 463,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 5762.98,
+          "total_ms": 5770.52,
+          "tokens_in": 577,
+          "tokens_out": 228,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 2596.32,
+          "total_ms": 2603.32,
+          "tokens_in": 149,
+          "tokens_out": 100,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 4911.46,
+          "total_ms": 5836.43,
+          "tokens_in": 26,
+          "tokens_out": 372,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 9141.4,
+          "total_ms": 9149.71,
+          "tokens_in": 1209,
+          "tokens_out": 184,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 4614.54,
+          "total_ms": 4621.26,
+          "tokens_in": 809,
+          "tokens_out": 230,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 17918.12,
+          "total_ms": 17924.6,
+          "tokens_in": 938,
+          "tokens_out": 478,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 4862.92,
+          "total_ms": 4870.54,
+          "tokens_in": 570,
+          "tokens_out": 216,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 2860.92,
+          "total_ms": 2866.76,
+          "tokens_in": 157,
+          "tokens_out": 108,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 5633.23,
+          "total_ms": 6201.75,
+          "tokens_in": 538,
+          "tokens_out": 424,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 3286.0,
+          "total_ms": 3293.43,
+          "tokens_in": 1210,
+          "tokens_out": 187,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 3941.04,
+          "total_ms": 3947.84,
+          "tokens_in": 811,
+          "tokens_out": 220,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 9216.6,
+          "total_ms": 16464.03,
+          "tokens_in": 357,
+          "tokens_out": 499,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 2850.26,
+          "total_ms": 2855.45,
+          "tokens_in": 488,
+          "tokens_out": 185,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 2636.56,
+          "total_ms": 2651.62,
+          "tokens_in": 162,
+          "tokens_out": 114,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 8470.05,
+          "total_ms": 8475.91,
+          "tokens_in": 557,
+          "tokens_out": 267,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 4369.54,
+          "total_ms": 4391.41,
+          "tokens_in": 692,
+          "tokens_out": 186,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 4645.71,
+          "total_ms": 4652.36,
+          "tokens_in": 791,
+          "tokens_out": 229,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 17672.55,
+          "total_ms": 17683.21,
+          "tokens_in": 924,
+          "tokens_out": 415,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 4488.84,
+          "total_ms": 4494.03,
+          "tokens_in": 480,
+          "tokens_out": 178,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 6287.95,
+          "total_ms": 6295.47,
+          "tokens_in": 29,
+          "tokens_out": 111,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 13725.19,
+          "total_ms": 13739.96,
+          "tokens_in": 542,
+          "tokens_out": 375,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 4491.89,
+          "total_ms": 4498.89,
+          "tokens_in": 1208,
+          "tokens_out": 186,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 7617.97,
+          "total_ms": 7629.47,
+          "tokens_in": 598,
+          "tokens_out": 206,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 16886.41,
+          "total_ms": 16904.45,
+          "tokens_in": 862,
+          "tokens_out": 333,
+          "cost_usd": 0.0
+        }
+      ]
+    },
+    {
+      "concurrency": 4,
+      "requests": 30,
+      "ok": 30,
+      "errors": 0,
+      "ttft_p50_ms": 5344.85,
+      "ttft_p95_ms": 8598.9,
+      "total_p50_ms": 5352.35,
+      "total_p95_ms": 8606.67,
+      "rps": 0.639,
+      "tokens_in": 16419,
+      "tokens_out": 7421,
+      "cost_usd": 0.0,
+      "note": "при n=30 оценка p95 имеет повышенную дисперсию",
+      "samples": [
+        {
+          "ok": true,
+          "ttft_ms": 4284.47,
+          "total_ms": 4292.71,
+          "tokens_in": 497,
+          "tokens_out": 223,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 3033.06,
+          "total_ms": 3042.29,
+          "tokens_in": 34,
+          "tokens_out": 114,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 7875.28,
+          "total_ms": 7884.71,
+          "tokens_in": 540,
+          "tokens_out": 347,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 6086.81,
+          "total_ms": 6095.08,
+          "tokens_in": 1208,
+          "tokens_out": 188,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 5955.41,
+          "total_ms": 5962.37,
+          "tokens_in": 598,
+          "tokens_out": 183,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 6076.65,
+          "total_ms": 6082.95,
+          "tokens_in": 531,
+          "tokens_out": 404,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 3241.07,
+          "total_ms": 3250.09,
+          "tokens_in": 402,
+          "tokens_out": 174,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 7188.19,
+          "total_ms": 7204.88,
+          "tokens_in": 32,
+          "tokens_out": 112,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 13219.15,
+          "total_ms": 13228.2,
+          "tokens_in": 538,
+          "tokens_out": 352,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 3880.79,
+          "total_ms": 3897.63,
+          "tokens_in": 1211,
+          "tokens_out": 194,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 4926.31,
+          "total_ms": 4942.22,
+          "tokens_in": 790,
+          "tokens_out": 200,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 7488.75,
+          "total_ms": 7497.08,
+          "tokens_in": 903,
+          "tokens_out": 451,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 5229.11,
+          "total_ms": 5240.1,
+          "tokens_in": 439,
+          "tokens_out": 210,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 2701.16,
+          "total_ms": 2713.47,
+          "tokens_in": 32,
+          "tokens_out": 115,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 4895.57,
+          "total_ms": 4908.68,
+          "tokens_in": 26,
+          "tokens_out": 326,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 3812.0,
+          "total_ms": 3822.44,
+          "tokens_in": 1207,
+          "tokens_out": 174,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 6557.58,
+          "total_ms": 6571.0,
+          "tokens_in": 608,
+          "tokens_out": 233,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 6366.5,
+          "total_ms": 6374.76,
+          "tokens_in": 869,
+          "tokens_out": 393,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 5880.22,
+          "total_ms": 5884.94,
+          "tokens_in": 404,
+          "tokens_out": 239,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 5344.85,
+          "total_ms": 5352.35,
+          "tokens_in": 161,
+          "tokens_out": 116,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 5142.24,
+          "total_ms": 5152.35,
+          "tokens_in": 537,
+          "tokens_out": 330,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 4471.21,
+          "total_ms": 4480.95,
+          "tokens_in": 693,
+          "tokens_out": 187,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 8280.82,
+          "total_ms": 8292.89,
+          "tokens_in": 599,
+          "tokens_out": 215,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 7920.2,
+          "total_ms": 7930.69,
+          "tokens_in": 37,
+          "tokens_out": 425,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 3292.68,
+          "total_ms": 3302.96,
+          "tokens_in": 500,
+          "tokens_out": 205,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 2365.62,
+          "total_ms": 2376.69,
+          "tokens_in": 34,
+          "tokens_out": 114,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 5842.03,
+          "total_ms": 5851.03,
+          "tokens_in": 26,
+          "tokens_out": 359,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 3758.63,
+          "total_ms": 3781.94,
+          "tokens_in": 1210,
+          "tokens_out": 183,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 5774.35,
+          "total_ms": 5781.13,
+          "tokens_in": 608,
+          "tokens_out": 205,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 8598.9,
+          "total_ms": 8606.67,
+          "tokens_in": 1145,
+          "tokens_out": 450,
+          "cost_usd": 0.0
+        }
+      ]
+    },
+    {
+      "concurrency": 8,
+      "requests": 30,
+      "ok": 21,
+      "errors": 9,
+      "ttft_p50_ms": 7056.24,
+      "ttft_p95_ms": 14965.17,
+      "total_p50_ms": 7064.24,
+      "total_p95_ms": 14977.07,
+      "rps": 0.904,
+      "tokens_in": 13967,
+      "tokens_out": 6140,
+      "cost_usd": 0.0,
+      "note": "при n=30 оценка p95 имеет повышенную дисперсию",
+      "samples": [
+        {
+          "ok": false,
+          "error": {
+            "request_id": "req-f2d8156168b3",
+            "status": "failed",
+            "error": "status_code: 403, model_name: GigaChat/GigaChat-4-708B-A41, body: <!DOCTYPE html>\n<html>\n<head>\n  <meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\">\n</head>\n<body>\n  <div style=\"text-align: center;\">\n    <h1>Forbidden</h1>\n    <p id=\"REQUEST-DATE\">Datetime: 2026-12-16 17:37:37 +0000</p>\n    <p id=\"REQUEST-IP\">IP: 82.202.137.149</p>\n    <p id=\"REQUEST-ID\">ID: bbilNhSWw0U1</p>\n    <p id=\"ORIGIN-ID\"></p>\n    <p>If you are not a bot, please copy the report and send it to our support team.</p>\n    <p><button onclick=\"copy()\">Copy</button></p>\n  </div>\n\n  <script>\n    function copy() {\n        document.oncopy = function (e) {\n            const t = {\n                report: {\n                    datetime: document.getElementById(\"REQUEST-DATE\").innerHTML,\n                    ip: document.getElementById(\"REQUEST-IP\").innerHTML,\n                    id: document.getElementById(\"REQUEST-ID\").innerHTML\n                }\n            };\n            e.clipboardData.setData(\"text\", JSON.stringify(t));\n            e.preventDefault();\n        };\n        document.execCommand(\"copy\");\n    }\n\n    document.addEventListener(\"DOMContentLoaded\", function() {\n        const origin = window.location.protocol + \"//\" + window.location.host;\n        document.getElementById('ORIGIN-ID').innerHTML = \"Origin: \" + origin;\n    });\n  </script>\n</body>\n</html>"
+          },
+          "total_ms": 5895.33
+        },
+        {
+          "ok": false,
+          "error": {
+            "request_id": "req-558586868104",
+            "status": "failed",
+            "error": "status_code: 403, model_name: GigaChat/GigaChat-4-708B-A41, body: <!DOCTYPE html>\n<html>\n<head>\n  <meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\">\n</head>\n<body>\n  <div style=\"text-align: center;\">\n    <h1>Forbidden</h1>\n    <p id=\"REQUEST-DATE\">Datetime: 2026-12-16 17:37:37 +0000</p>\n    <p id=\"REQUEST-IP\">IP: 87.242.86.28</p>\n    <p id=\"REQUEST-ID\">ID: bbi5ljSW24Y1</p>\n    <p id=\"ORIGIN-ID\"></p>\n    <p>If you are not a bot, please copy the report and send it to our support team.</p>\n    <p><button onclick=\"copy()\">Copy</button></p>\n  </div>\n\n  <script>\n    function copy() {\n        document.oncopy = function (e) {\n            const t = {\n                report: {\n                    datetime: document.getElementById(\"REQUEST-DATE\").innerHTML,\n                    ip: document.getElementById(\"REQUEST-IP\").innerHTML,\n                    id: document.getElementById(\"REQUEST-ID\").innerHTML\n                }\n            };\n            e.clipboardData.setData(\"text\", JSON.stringify(t));\n            e.preventDefault();\n        };\n        document.execCommand(\"copy\");\n    }\n\n    document.addEventListener(\"DOMContentLoaded\", function() {\n        const origin = window.location.protocol + \"//\" + window.location.host;\n        document.getElementById('ORIGIN-ID').innerHTML = \"Origin: \" + origin;\n    });\n  </script>\n</body>\n</html>"
+          },
+          "total_ms": 6265.69
+        },
+        {
+          "ok": true,
+          "ttft_ms": 7301.84,
+          "total_ms": 7317.55,
+          "tokens_in": 582,
+          "tokens_out": 426,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": false,
+          "error": {
+            "request_id": "req-e6d438d20460",
+            "status": "failed",
+            "error": "status_code: 403, model_name: GigaChat/GigaChat-4-708B-A41, body: <!DOCTYPE html>\n<html>\n<head>\n  <meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\">\n</head>\n<body>\n  <div style=\"text-align: center;\">\n    <h1>Forbidden</h1>\n    <p id=\"REQUEST-DATE\">Datetime: 2026-12-16 17:37:36 +0000</p>\n    <p id=\"REQUEST-IP\">IP: 87.242.86.28</p>\n    <p id=\"REQUEST-ID\">ID: abixAcSW2a61</p>\n    <p id=\"ORIGIN-ID\"></p>\n    <p>If you are not a bot, please copy the report and send it to our support team.</p>\n    <p><button onclick=\"copy()\">Copy</button></p>\n  </div>\n\n  <script>\n    function copy() {\n        document.oncopy = function (e) {\n            const t = {\n                report: {\n                    datetime: document.getElementById(\"REQUEST-DATE\").innerHTML,\n                    ip: document.getElementById(\"REQUEST-IP\").innerHTML,\n                    id: document.getElementById(\"REQUEST-ID\").innerHTML\n                }\n            };\n            e.clipboardData.setData(\"text\", JSON.stringify(t));\n            e.preventDefault();\n        };\n        document.execCommand(\"copy\");\n    }\n\n    document.addEventListener(\"DOMContentLoaded\", function() {\n        const origin = window.location.protocol + \"//\" + window.location.host;\n        document.getElementById('ORIGIN-ID').innerHTML = \"Origin: \" + origin;\n    });\n  </script>\n</body>\n</html>"
+          },
+          "total_ms": 5048.18
+        },
+        {
+          "ok": true,
+          "ttft_ms": 7056.24,
+          "total_ms": 7064.24,
+          "tokens_in": 1117,
+          "tokens_out": 177,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": false,
+          "error": {
+            "request_id": "req-38367427f402",
+            "status": "failed",
+            "error": "status_code: 403, model_name: GigaChat/GigaChat-4-708B-A41, body: <!DOCTYPE html>\n<html>\n<head>\n  <meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\">\n</head>\n<body>\n  <div style=\"text-align: center;\">\n    <h1>Forbidden</h1>\n    <p id=\"REQUEST-DATE\">Datetime: 2026-12-16 17:37:39 +0000</p>\n    <p id=\"REQUEST-IP\">IP: 82.202.137.149</p>\n    <p id=\"REQUEST-ID\">ID: dbiF3xSWIuQ1</p>\n    <p id=\"ORIGIN-ID\"></p>\n    <p>If you are not a bot, please copy the report and send it to our support team.</p>\n    <p><button onclick=\"copy()\">Copy</button></p>\n  </div>\n\n  <script>\n    function copy() {\n        document.oncopy = function (e) {\n            const t = {\n                report: {\n                    datetime: document.getElementById(\"REQUEST-DATE\").innerHTML,\n                    ip: document.getElementById(\"REQUEST-IP\").innerHTML,\n                    id: document.getElementById(\"REQUEST-ID\").innerHTML\n                }\n            };\n            e.clipboardData.setData(\"text\", JSON.stringify(t));\n            e.preventDefault();\n        };\n        document.execCommand(\"copy\");\n    }\n\n    document.addEventListener(\"DOMContentLoaded\", function() {\n        const origin = window.location.protocol + \"//\" + window.location.host;\n        document.getElementById('ORIGIN-ID').innerHTML = \"Origin: \" + origin;\n    });\n  </script>\n</body>\n</html>"
+          },
+          "total_ms": 8368.28
+        },
+        {
+          "ok": true,
+          "ttft_ms": 4228.65,
+          "total_ms": 4236.8,
+          "tokens_in": 55,
+          "tokens_out": 209,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 6296.48,
+          "total_ms": 6335.62,
+          "tokens_in": 21,
+          "tokens_out": 104,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 14965.17,
+          "total_ms": 14977.07,
+          "tokens_in": 538,
+          "tokens_out": 338,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": false,
+          "error": {
+            "request_id": "req-460c53e65090",
+            "status": "failed",
+            "error": "status_code: 403, model_name: GigaChat/GigaChat-4-708B-A41, body: <!DOCTYPE html>\n<html>\n<head>\n  <meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\">\n</head>\n<body>\n  <div style=\"text-align: center;\">\n    <h1>Forbidden</h1>\n    <p id=\"REQUEST-DATE\">Datetime: 2026-12-16 17:37:39 +0000</p>\n    <p id=\"REQUEST-IP\">IP: 82.202.137.149</p>\n    <p id=\"REQUEST-ID\">ID: dbi7VxSWIKo1</p>\n    <p id=\"ORIGIN-ID\"></p>\n    <p>If you are not a bot, please copy the report and send it to our support team.</p>\n    <p><button onclick=\"copy()\">Copy</button></p>\n  </div>\n\n  <script>\n    function copy() {\n        document.oncopy = function (e) {\n            const t = {\n                report: {\n                    datetime: document.getElementById(\"REQUEST-DATE\").innerHTML,\n                    ip: document.getElementById(\"REQUEST-IP\").innerHTML,\n                    id: document.getElementById(\"REQUEST-ID\").innerHTML\n                }\n            };\n            e.clipboardData.setData(\"text\", JSON.stringify(t));\n            e.preventDefault();\n        };\n        document.execCommand(\"copy\");\n    }\n\n    document.addEventListener(\"DOMContentLoaded\", function() {\n        const origin = window.location.protocol + \"//\" + window.location.host;\n        document.getElementById('ORIGIN-ID').innerHTML = \"Origin: \" + origin;\n    });\n  </script>\n</body>\n</html>"
+          },
+          "total_ms": 3431.26
+        },
+        {
+          "ok": false,
+          "error": {
+            "request_id": "req-104a65b28b55",
+            "status": "failed",
+            "error": "status_code: 403, model_name: GigaChat/GigaChat-4-708B-A41, body: <!DOCTYPE html>\n<html>\n<head>\n  <meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\">\n</head>\n<body>\n  <div style=\"text-align: center;\">\n    <h1>Forbidden</h1>\n    <p id=\"REQUEST-DATE\">Datetime: 2026-12-16 17:37:37 +0000</p>\n    <p id=\"REQUEST-IP\">IP: 87.242.86.28</p>\n    <p id=\"REQUEST-ID\">ID: bbi6FkSW20U1</p>\n    <p id=\"ORIGIN-ID\"></p>\n    <p>If you are not a bot, please copy the report and send it to our support team.</p>\n    <p><button onclick=\"copy()\">Copy</button></p>\n  </div>\n\n  <script>\n    function copy() {\n        document.oncopy = function (e) {\n            const t = {\n                report: {\n                    datetime: document.getElementById(\"REQUEST-DATE\").innerHTML,\n                    ip: document.getElementById(\"REQUEST-IP\").innerHTML,\n                    id: document.getElementById(\"REQUEST-ID\").innerHTML\n                }\n            };\n            e.clipboardData.setData(\"text\", JSON.stringify(t));\n            e.preventDefault();\n        };\n        document.execCommand(\"copy\");\n    }\n\n    document.addEventListener(\"DOMContentLoaded\", function() {\n        const origin = window.location.protocol + \"//\" + window.location.host;\n        document.getElementById('ORIGIN-ID').innerHTML = \"Origin: \" + origin;\n    });\n  </script>\n</body>\n</html>"
+          },
+          "total_ms": 567.42
+        },
+        {
+          "ok": false,
+          "error": {
+            "request_id": "req-aec3b2cf1f05",
+            "status": "failed",
+            "error": "status_code: 403, model_name: GigaChat/GigaChat-4-708B-A41, body: <!DOCTYPE html>\n<html>\n<head>\n  <meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\">\n</head>\n<body>\n  <div style=\"text-align: center;\">\n    <h1>Forbidden</h1>\n    <p id=\"REQUEST-DATE\">Datetime: 2026-12-16 17:37:40 +0000</p>\n    <p id=\"REQUEST-IP\">IP: 82.202.137.149</p>\n    <p id=\"REQUEST-ID\">ID: ebidT1TWIW21</p>\n    <p id=\"ORIGIN-ID\"></p>\n    <p>If you are not a bot, please copy the report and send it to our support team.</p>\n    <p><button onclick=\"copy()\">Copy</button></p>\n  </div>\n\n  <script>\n    function copy() {\n        document.oncopy = function (e) {\n            const t = {\n                report: {\n                    datetime: document.getElementById(\"REQUEST-DATE\").innerHTML,\n                    ip: document.getElementById(\"REQUEST-IP\").innerHTML,\n                    id: document.getElementById(\"REQUEST-ID\").innerHTML\n                }\n            };\n            e.clipboardData.setData(\"text\", JSON.stringify(t));\n            e.preventDefault();\n        };\n        document.execCommand(\"copy\");\n    }\n\n    document.addEventListener(\"DOMContentLoaded\", function() {\n        const origin = window.location.protocol + \"//\" + window.location.host;\n        document.getElementById('ORIGIN-ID').innerHTML = \"Origin: \" + origin;\n    });\n  </script>\n</body>\n</html>"
+          },
+          "total_ms": 2498.99
+        },
+        {
+          "ok": true,
+          "ttft_ms": 7500.24,
+          "total_ms": 7519.06,
+          "tokens_in": 474,
+          "tokens_out": 182,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 2349.06,
+          "total_ms": 2363.76,
+          "tokens_in": 29,
+          "tokens_out": 109,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 6348.43,
+          "total_ms": 6360.78,
+          "tokens_in": 26,
+          "tokens_out": 366,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 4384.56,
+          "total_ms": 4392.83,
+          "tokens_in": 1211,
+          "tokens_out": 191,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": false,
+          "error": {
+            "request_id": "req-91b4402b4972",
+            "status": "failed",
+            "error": "status_code: 403, model_name: GigaChat/GigaChat-4-708B-A41, body: <!DOCTYPE html>\n<html>\n<head>\n  <meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\">\n</head>\n<body>\n  <div style=\"text-align: center;\">\n    <h1>Forbidden</h1>\n    <p id=\"REQUEST-DATE\">Datetime: 2026-12-16 17:37:40 +0000</p>\n    <p id=\"REQUEST-IP\">IP: 82.202.137.149</p>\n    <p id=\"REQUEST-ID\">ID: ebi9h1TWIqM1</p>\n    <p id=\"ORIGIN-ID\"></p>\n    <p>If you are not a bot, please copy the report and send it to our support team.</p>\n    <p><button onclick=\"copy()\">Copy</button></p>\n  </div>\n\n  <script>\n    function copy() {\n        document.oncopy = function (e) {\n            const t = {\n                report: {\n                    datetime: document.getElementById(\"REQUEST-DATE\").innerHTML,\n                    ip: document.getElementById(\"REQUEST-IP\").innerHTML,\n                    id: document.getElementById(\"REQUEST-ID\").innerHTML\n                }\n            };\n            e.clipboardData.setData(\"text\", JSON.stringify(t));\n            e.preventDefault();\n        };\n        document.execCommand(\"copy\");\n    }\n\n    document.addEventListener(\"DOMContentLoaded\", function() {\n        const origin = window.location.protocol + \"//\" + window.location.host;\n        document.getElementById('ORIGIN-ID').innerHTML = \"Origin: \" + origin;\n    });\n  </script>\n</body>\n</html>"
+          },
+          "total_ms": 526.22
+        },
+        {
+          "ok": true,
+          "ttft_ms": 12309.78,
+          "total_ms": 12318.7,
+          "tokens_in": 1139,
+          "tokens_out": 565,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 9449.73,
+          "total_ms": 9469.06,
+          "tokens_in": 410,
+          "tokens_out": 182,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": false,
+          "error": {
+            "request_id": "req-abcc89e89e9d",
+            "status": "failed",
+            "error": "status_code: 403, model_name: GigaChat/GigaChat-4-708B-A41, body: <!DOCTYPE html>\n<html>\n<head>\n  <meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\">\n</head>\n<body>\n  <div style=\"text-align: center;\">\n    <h1>Forbidden</h1>\n    <p id=\"REQUEST-DATE\">Datetime: 2026-12-16 17:37:41 +0000</p>\n    <p id=\"REQUEST-IP\">IP: 87.242.86.28</p>\n    <p id=\"REQUEST-ID\">ID: fbiS5DTW1mI1</p>\n    <p id=\"ORIGIN-ID\"></p>\n    <p>If you are not a bot, please copy the report and send it to our support team.</p>\n    <p><button onclick=\"copy()\">Copy</button></p>\n  </div>\n\n  <script>\n    function copy() {\n        document.oncopy = function (e) {\n            const t = {\n                report: {\n                    datetime: document.getElementById(\"REQUEST-DATE\").innerHTML,\n                    ip: document.getElementById(\"REQUEST-IP\").innerHTML,\n                    id: document.getElementById(\"REQUEST-ID\").innerHTML\n                }\n            };\n            e.clipboardData.setData(\"text\", JSON.stringify(t));\n            e.preventDefault();\n        };\n        document.execCommand(\"copy\");\n    }\n\n    document.addEventListener(\"DOMContentLoaded\", function() {\n        const origin = window.location.protocol + \"//\" + window.location.host;\n        document.getElementById('ORIGIN-ID').innerHTML = \"Origin: \" + origin;\n    });\n  </script>\n</body>\n</html>"
+          },
+          "total_ms": 1644.31
+        },
+        {
+          "ok": true,
+          "ttft_ms": 7761.73,
+          "total_ms": 8557.05,
+          "tokens_in": 571,
+          "tokens_out": 459,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 3977.45,
+          "total_ms": 3989.93,
+          "tokens_in": 1212,
+          "tokens_out": 186,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 8538.05,
+          "total_ms": 8546.27,
+          "tokens_in": 603,
+          "tokens_out": 251,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 17751.16,
+          "total_ms": 17760.86,
+          "tokens_in": 1329,
+          "tokens_out": 613,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 7856.66,
+          "total_ms": 7868.99,
+          "tokens_in": 487,
+          "tokens_out": 185,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 4779.81,
+          "total_ms": 4808.24,
+          "tokens_in": 29,
+          "tokens_out": 111,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 6559.44,
+          "total_ms": 6575.18,
+          "tokens_in": 718,
+          "tokens_out": 437,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 5107.29,
+          "total_ms": 5209.36,
+          "tokens_in": 1211,
+          "tokens_out": 186,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 3971.98,
+          "total_ms": 4003.9,
+          "tokens_in": 608,
+          "tokens_out": 189,
+          "cost_usd": 0.0
+        },
+        {
+          "ok": true,
+          "ttft_ms": 13155.59,
+          "total_ms": 13172.37,
+          "tokens_in": 1597,
+          "tokens_out": 674,
+          "cost_usd": 0.0
+        }
+      ]
+    }
+  ]
+}

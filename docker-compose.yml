@@ -1,0 +1,113 @@
+services:
+  postgres:
+    image: postgres:19-alpine
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-nimbus}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-nimbus_pass}
+      POSTGRES_DB: ${POSTGRES_DB:-nimbus}
+    ports:
+      - "5432:5432"
+    volumes:
+      # начиная с pg 18+ путь данных /var/lib/postgresql
+      - pg_data:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-nimbus} -d ${POSTGRES_DB:-nimbus}"]
+      interval: 3s
+      timeout: 3s
+      retries: 15
+
+  qdrant:
+    image: qdrant/qdrant:v1.20.3
+    ports:
+      - "6333:6333"
+    volumes:
+      - qdrant_data:/qdrant/storage
+    healthcheck:
+      # в образе qdrant нет curl/wget, проверяем сокет через bash
+      test: ["CMD-SHELL", "bash -c 'exec 3<>/dev/tcp/127.0.0.1/6333' || exit 1"]
+      interval: 3s
+      timeout: 3s
+      retries: 15
+
+  phoenix:
+    image: arizephoenix/phoenix:version-22.3.0
+    ports:
+      - "6006:6006"
+    environment:
+      PHOENIX_WORKING_DIR: /mnt/data
+      PHOENIX_ENABLE_AUTH: "false"
+    volumes:
+      - phoenix_data:/mnt/data
+    healthcheck:
+      test: ["CMD", "python3", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:6006/healthz')"]
+      interval: 5s
+      timeout: 5s
+      start_period: 45s
+      retries: 25
+
+  domain-api:
+    build:
+      context: .
+      dockerfile: Dockerfile.domain
+    ports:
+      - "8001:8001"
+    environment:
+      DATABASE_URL: ${DATABASE_URL:-postgresql://nimbus:nimbus_pass@postgres:5432/nimbus}
+      TOKEN_ALICE: ${TOKEN_ALICE:-tok-alice-aurora-01}
+      TOKEN_ANTON: ${TOKEN_ANTON:-tok-anton-aurora-02}
+      TOKEN_OLGA: ${TOKEN_OLGA:-tok-olga-aurora-op}
+      TOKEN_BORIS: ${TOKEN_BORIS:-tok-boris-borealis-01}
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python3", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8001/health')"]
+      interval: 3s
+      timeout: 3s
+      retries: 15
+
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile.app
+    ports:
+      - "8000:8000"
+    environment:
+      CONFIG_NAME: ${CONFIG_NAME:-baseline}
+      LLM_MODE: ${LLM_MODE:-live}
+      LLM_API_KEY: ${LLM_API_KEY:-}
+      LLM_BASE_URL: ${LLM_BASE_URL:-https://foundation-models.api.cloud.ru/v1}
+      LLM_MODEL: ${LLM_MODEL:-GigaChat/GigaChat-4-708B-A41}
+      EMBED_MODE: ${EMBED_MODE:-local}
+      EMBED_MODEL: ${EMBED_MODEL:-sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2}
+      EMBED_DIM: ${EMBED_DIM:-384}
+      DATABASE_URL: ${DATABASE_URL:-postgresql://nimbus:nimbus_pass@postgres:5432/nimbus}
+      QDRANT_URL: ${QDRANT_URL:-http://qdrant:6333}
+      DOMAIN_API_URL: ${DOMAIN_API_URL:-http://domain-api:8001}
+      OTEL_ENDPOINT: ${OTEL_ENDPOINT:-http://phoenix:6006/v1/traces}
+      TOKEN_ALICE: ${TOKEN_ALICE:-tok-alice-aurora-01}
+      TOKEN_ANTON: ${TOKEN_ANTON:-tok-anton-aurora-02}
+      TOKEN_OLGA: ${TOKEN_OLGA:-tok-olga-aurora-op}
+      TOKEN_BORIS: ${TOKEN_BORIS:-tok-boris-borealis-01}
+      JUDGE_MODEL: ${JUDGE_MODEL:-GigaChat/GigaChat-4-708B-A41}
+    volumes:
+      - ./artifacts:/srv/artifacts
+    depends_on:
+      postgres:
+        condition: service_healthy
+      qdrant:
+        condition: service_healthy
+      phoenix:
+        condition: service_healthy
+      domain-api:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python3", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health')"]
+      interval: 5s
+      timeout: 5s
+      retries: 15
+
+volumes:
+  pg_data:
+  qdrant_data:
+  phoenix_data:

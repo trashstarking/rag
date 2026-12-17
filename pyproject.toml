@@ -1,0 +1,34 @@
+[project]
+name = "nimbus-agent"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115.0,<1.0.0",
+    "uvicorn[standard]>=0.34.0,<1.0.0",
+    "pydantic>=2.10.0,<3.0.0",
+    "pydantic-settings>=2.7.0,<3.0.0",
+    "pydantic-ai-slim[openai,retries]>=2.81.0",
+    "openai>=3.50.0,<4.0.0",
+    "httpx>=0.28.0,<1.0.0",
+    "psycopg[binary,pool]>=3.2.0,<4.0.0",
+    "qdrant-client>=1.20.1,<2.0.0",
+    "fastembed>=0.5.0",
+    "pyyaml>=6.0.2,<7.0.0",
+    "opentelemetry-api>=1.30.0",
+    "opentelemetry-sdk>=1.30.0",
+    "opentelemetry-exporter-otlp-proto-http>=1.30.0",
+    "openinference-instrumentation-pydantic-ai>=0.1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3.0",
+    "pytest-asyncio>=0.25.0",
+    "ruff>=0.9.0",
+]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "session"
+asyncio_default_test_loop_scope = "session"
+testpaths = ["tests"]

@@ -1,0 +1,58 @@
+{
+  "requests": [
+    {
+      "request_id": "req-7b6b364ec3c8",
+      "config_name": "baseline",
+      "config_version": "baseline-v1",
+      "status": "completed",
+      "total_ms": 2751.93
+    },
+    {
+      "request_id": "req-c8ce85a94ce9",
+      "config_name": "candidate",
+      "config_version": "candidate-v1",
+      "status": "completed",
+      "total_ms": 4114.56
+    },
+    {
+      "request_id": "req-440c8b8c9daa",
+      "config_name": "baseline",
+      "config_version": "baseline-v1",
+      "status": "completed",
+      "total_ms": 3981.17
+    }
+  ],
+  "messages": [
+    {
+      "id": 782,
+      "role": "user",
+      "preview": "Какой у моей организации сейчас тариф?"
+    },
+    {
+      "id": 783,
+      "role": "assistant",
+      "preview": "У вашей организации Aurora (tenant_id: aurora) сейчас тариф **Team**, регион — eu. Из данных API: хранилище используется"
+    },
+    {
+      "id": 784,
+      "role": "user",
+      "preview": "Сколько дней хранится корзина на Team?"
+    },
+    {
+      "id": 785,
+      "role": "assistant",
+      "preview": "На тарифе **Team** корзина хранит удалённые файлы **30 дней** (документ `deleted_retention v2`). После истечения этого с"
+    },
+    {
+      "id": 786,
+      "role": "user",
+      "preview": "Напомни кратко наш тариф и срок корзины из предыдущих ответов."
+    },
+    {
+      "id": 787,
+      "role": "assistant",
+      "preview": "Тариф вашей организации Aurora — **Team** (регион eu, хранилище 480 GiB из 500 GiB). Срок хранения корзины на тарифе Tea"
+    }
+  ],
+  "rollback_answer": "Тариф вашей организации Aurora — **Team** (регион eu, хранилище 480 GiB из 500 GiB). Срок хранения корзины на тарифе Team — **30 дней** (документ `deleted_retention v2`), после чего восстановление удалённых файлов средствами NimbusDesk недоступно."
+}

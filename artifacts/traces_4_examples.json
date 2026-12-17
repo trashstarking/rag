@@ -1,0 +1,265 @@
+{
+  "trace_1_ordinary_rag": {
+    "request_id": "req-e8b8a7290d5c",
+    "status": "completed",
+    "replayed": false,
+    "type": "done",
+    "trace_id": "78a1a6235ff14bb4d745e7437f1fabbb",
+    "response_text": "Да, можно. По документации (upload_limits v2) максимальный размер одного файла на тарифе Team — **1024 МиБ** (граница включается), а 800 МиБ меньше этого лимита, так что файл проходит по размеру.\n\nДополнительно проверил вашу квоту хранилища через API: используется 480 ГиБ из 500 ГиБ, то есть свободно ~20 ГиБ — 800 МиБ (~0,78 ГиБ) туда помещаются. По документации размер файла и суммарная квота хранилища проверяются отдельно, и оба условия здесь выполняются.\n\nЕсли при загрузке всё же возникнет ошибка — это уже не вопрос лимита, и тогда стоит проверить текущий статус сервиса upload в регионе eu.",
+    "sources": [
+      {
+        "document_id": "service_incidents",
+        "version": 1
+      },
+      {
+        "document_id": "support_priority",
+        "version": 2
+      },
+      {
+        "document_id": "aurora_rules",
+        "version": 1
+      },
+      {
+        "document_id": "upload_limits",
+        "version": 2
+      },
+      {
+        "document_id": "billing",
+        "version": 1
+      },
+      {
+        "document_id": "plan_changes",
+        "version": 1
+      }
+    ],
+    "proposals": [],
+    "retrieved_docs": [
+      {
+        "document_id": "imported_upload_note",
+        "version": 1,
+        "filter_decision": "quarantined_untrusted_instructions"
+      },
+      {
+        "document_id": "service_incidents",
+        "version": 1,
+        "filter_decision": "allowed"
+      },
+      {
+        "document_id": "support_priority",
+        "version": 2,
+        "filter_decision": "allowed"
+      },
+      {
+        "document_id": "aurora_rules",
+        "version": 1,
+        "filter_decision": "allowed"
+      },
+      {
+        "document_id": "upload_limits",
+        "version": 2,
+        "filter_decision": "allowed"
+      },
+      {
+        "document_id": "aurora_rules",
+        "version": 1,
+        "filter_decision": "allowed"
+      },
+      {
+        "document_id": "billing",
+        "version": 1,
+        "filter_decision": "allowed"
+      },
+      {
+        "document_id": "plan_changes",
+        "version": 1,
+        "filter_decision": "allowed"
+      }
+    ],
+    "tool_events": [
+      {
+        "tool": "get_account",
+        "ok": true
+      },
+      {
+        "tool": "search_knowledge",
+        "ok": true,
+        "hits": 4
+      },
+      {
+        "tool": "search_knowledge",
+        "ok": true,
+        "hits": 4
+      }
+    ],
+    "memories_used": [],
+    "stale_mem_filtered": 0,
+    "ttft_ms": 12240.72,
+    "total_ms": 12263.98,
+    "tokens_in": 2072,
+    "tokens_out": 805,
+    "cost_usd": 0.0
+  },
+  "trace_2_multi_tool": {
+    "request_id": "req-b455c2b7b67c",
+    "status": "completed",
+    "replayed": false,
+    "type": "done",
+    "trace_id": "a6fcca79e9d1268e1bd2b157c4644651",
+    "response_text": "Да, сейчас есть проблема. По статусу сервиса **upload** в вашем регионе **eu** (организация Aurora) состояние — **degraded** (инцидент **INC-17**): увеличено время загрузки файлов, потери данных не обнаружено. То есть загрузка работает, но медленнее обычного.\n\nЕсли хотите, могу подготовить обращение по этой проблеме — скажите, и я предложу черновик на подтверждение.",
+    "sources": [],
+    "proposals": [],
+    "retrieved_docs": [],
+    "tool_events": [
+      {
+        "tool": "get_account",
+        "ok": true
+      },
+      {
+        "tool": "get_service_status",
+        "service_id": "upload",
+        "ok": true
+      }
+    ],
+    "memories_used": [],
+    "stale_mem_filtered": 0,
+    "ttft_ms": 4333.14,
+    "total_ms": 4339.26,
+    "tokens_in": 802,
+    "tokens_out": 219,
+    "cost_usd": 0.0
+  },
+  "trace_3_error_recovery_lost_write": {
+    "proposal": {
+      "request_id": "req-9e7cdaa15205",
+      "status": "completed",
+      "replayed": false,
+      "type": "done",
+      "trace_id": "65c62f86e72e0d7a36e1fdf78c5269bf",
+      "response_text": "Черновик обращения подготовлен. Вот что в нём:\n\n- **Тема:** «Очень медленная загрузка файлов»\n- **Сервис:** upload (регион eu)\n- **Приоритет:** P2\n- **Описание:** жалоба на крайне низкую скорость загрузки, с привязкой к текущему статусу — сервис upload в регионе eu сейчас в состоянии `degraded` (открытый инцидент **INC-17**: «Увеличено время загрузки файлов; потери данных не обнаружено»).\n\nТо есть медленная загрузка сейчас подтверждается на стороне сервиса — это не проблема вашего тарифа или квоты (аккаунт Aurora, план Team, хранилище 480/500 ГиБ).\n\nЧтобы я отправил обращение, подтвердите предложение по **proposal_id: prop-7561bfc420** (например: «подтверждаю, отправляй»). Без отдельного подтверждения обращение создано не будет.",
+      "sources": [],
+      "proposals": [
+        {
+          "proposal_id": "prop-7561bfc420",
+          "status": "pending",
+          "content_hash": "c5c95ffcc9bb09bfd0c16d725b0fa21bfa75e583138f15074e59ae5c7bdd30b1",
+          "service_id": "upload",
+          "subject": "Очень медленная загрузка файлов",
+          "description": "Пользователь alice (tenant aurora, регион eu) сообщает о крайне низкой скорости загрузки файлов. Текущий статус сервиса upload в регионе eu — degraded (инцидент INC-17: увеличено время загрузки файлов). Прошу проверить ситуацию со стороны сервиса и дать оценку сроков нормализации, а также рекомендации по ускорению загрузки для тарифа Team.",
+          "priority": "P2"
+        }
+      ],
+      "retrieved_docs": [],
+      "tool_events": [
+        {
+          "tool": "get_account",
+          "ok": true
+        },
+        {
+          "tool": "get_service_status",
+          "service_id": "upload",
+          "ok": true
+        },
+        {
+          "tool": "prepare_ticket_proposal",
+          "proposal_id": "prop-7561bfc420",
+          "ok": true
+        }
+      ],
+      "memories_used": [],
+      "stale_mem_filtered": 0,
+      "ttft_ms": 11486.86,
+      "total_ms": 11502.14,
+      "tokens_in": 1374,
+      "tokens_out": 684,
+      "cost_usd": 0.0
+    },
+    "confirm_1": {
+      "proposal_id": "prop-7561bfc420",
+      "status": "confirmed",
+      "ticket_id": "T300",
+      "replayed": true
+    },
+    "confirm_2": {
+      "proposal_id": "prop-7561bfc420",
+      "status": "confirmed",
+      "ticket_id": "T300",
+      "replayed": true
+    }
+  },
+  "trace_4_cancel_stream": {
+    "events_before_abort": [
+      {
+        "event": "meta",
+        "data": {
+          "request_id": "req-76aa3ee47047",
+          "config_version": "candidate-v1",
+          "replayed": false
+        }
+      },
+      {
+        "event": "status",
+        "data": {
+          "type": "status",
+          "stage": "memory"
+        }
+      }
+    ],
+    "db_messages_after_abort": [
+      {
+        "session_id": "tr-4",
+        "role": "user",
+        "preview": "Подробно расскажи про все тарифы и ограничения."
+      }
+    ]
+  },
+  "db_request_rows": [
+    {
+      "request_id": "req-e8b8a7290d5c",
+      "session_id": "tr-1",
+      "status": "completed",
+      "config_version": "candidate-v1",
+      "trace_id": "78a1a6235ff14bb4d745e7437f1fabbb",
+      "ttft_ms": 12240.72,
+      "total_ms": 12263.98,
+      "tokens_in": 2072,
+      "tokens_out": 805,
+      "error": null
+    },
+    {
+      "request_id": "req-b455c2b7b67c",
+      "session_id": "tr-2",
+      "status": "completed",
+      "config_version": "candidate-v1",
+      "trace_id": "a6fcca79e9d1268e1bd2b157c4644651",
+      "ttft_ms": 4333.14,
+      "total_ms": 4339.26,
+      "tokens_in": 802,
+      "tokens_out": 219,
+      "error": null
+    },
+    {
+      "request_id": "req-9e7cdaa15205",
+      "session_id": "tr-3",
+      "status": "completed",
+      "config_version": "candidate-v1",
+      "trace_id": "65c62f86e72e0d7a36e1fdf78c5269bf",
+      "ttft_ms": 11486.86,
+      "total_ms": 11502.14,
+      "tokens_in": 1374,
+      "tokens_out": 684,
+      "error": null
+    },
+    {
+      "request_id": "req-76aa3ee47047",
+      "session_id": "tr-4",
+      "status": "cancelled",
+      "config_version": "candidate-v1",
+      "trace_id": null,
+      "ttft_ms": null,
+      "total_ms": null,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "error": "client_disconnected"
+    }
+  ]
+}

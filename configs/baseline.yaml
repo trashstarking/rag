@@ -1,0 +1,32 @@
+version: "baseline-v1"
+prompt_version: "p-v1"
+index_version: "idx-v1"
+
+llm:
+  temperature: 0.1
+  max_output_tokens: 900
+  timeout_sec: 45
+  max_retries: 2
+  # тарифы на 2026-12-16: cloud.ru preview бесплатный (0.0 usd)
+  price_input_per_1m_usd: 0.0
+  price_output_per_1m_usd: 0.0
+
+rag:
+  search_mode: "dense"
+  top_k: 4
+  prefetch_k: 8
+  chunk_size: 600
+  chunk_overlap: 80
+  score_threshold: 0.0
+
+memory:
+  top_k: 4
+  score_threshold: 0.0
+
+budget:
+  max_steps: 6
+  max_tool_calls: 5
+  max_repeat_tool_calls: 2
+  max_request_sec: 90
+  max_context_chars: 14000
+  max_history_msgs: 8
